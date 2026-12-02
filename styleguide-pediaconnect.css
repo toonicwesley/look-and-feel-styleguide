@@ -44,7 +44,7 @@
        gedeeld gaan worden door jullie projecten */
 
    /* Kleuren */
-   /* Kleuren */
+   /* MARK: Kleuren */
    :root {
 
       /* color-scheme background */
@@ -200,7 +200,9 @@
    .pink-btn {
       background-color: var(--button-rainbow-pink-color);
    }
-
+   .black-btn {
+      background-color: var();
+   }
    .backgroundcolor {
       background-color: var(--site-background-color);
       color: var(--text-default-bomba-color)
